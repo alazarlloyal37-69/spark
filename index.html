@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cut">
+  <meta name="theme-color" content="#ff5a5f">
+  <meta name="description" content="Spark: meet someone real. A free dating app with no paywalls and no ads.">
+  <title>Spark</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💗</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app"><div class="center-screen"><div class="spinner"></div></div></div>
+  <nav id="nav" hidden>
+    <a href="#/discover" data-tab="discover"><span class="ico">🔥</span><span>Discover</span></a>
+    <a href="#/matches" data-tab="matches"><span class="ico">💬</span><span>Matches</span><b id="unread" hidden></b></a>
+    <a href="#/profile" data-tab="profile"><span class="ico">👤</span><span>Profile</span></a>
+  </nav>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
